@@ -34,7 +34,22 @@ Gmail Trigger → Google Gemini Chat Model → AI Agent → Telegram Bot
 
 ## Screenshots
 
-Workflow screenshots and sample outputs will be added here.
+## Screenshots
+
+### Workflow
+Shows the complete n8n email summarization workflow.
+
+![Workflow](workflow_kea.JPG)
+
+### Successful Execution
+Shows the workflow running successfully.
+
+![Execution](execution_kea.JPG)
+
+### Telegram Summary
+Example of the AI-generated email summary delivered to Telegram.
+
+![Telegram Summary](telegram_message_summary_kea.JPG)
 
 ## Future Improvements
 
